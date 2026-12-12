@@ -1,5 +1,7 @@
 # 로그폴리오 (Logfolio)
 
+![Date](https://img.shields.io/badge/기간-2026.09_~_2026.11-6B7280?style=for-the-badge)
+
 ![로그폴리오 대표 이미지](docs/screenshots/hero.png)
 
 **기억이 아니라, 매일 3줄 기록으로 쓰는 포트폴리오·이력서·자소서.**
